@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="22758" systemVersion="23F79" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="AudioSegment" representedClassName="AudioSegment" syncable="YES">
+        <attribute name="duration" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="filePath" attributeType="String"/>
+        <attribute name="fileSize" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="generatedAt" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="id" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="lastAccessedAt" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="paragraphId" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="speed" attributeType="Float" defaultValueString="1.0" usesScalarValueType="YES"/>
+        <attribute name="voiceId" attributeType="String"/>
+        <relationship name="paragraph" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Paragraph" inverseName="audioSegment" inverseEntity="Paragraph"/>
+    </entity>
+    <entity name="Book" representedClassName="Book" syncable="YES">
+        <attribute name="author" attributeType="String"/>
+        <attribute name="coverImage" optional="YES" attributeType="Binary" allowsExternalBinaryDataStorage="YES"/>
+        <attribute name="estimatedDuration" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="id" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="importedAt" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="lastOpenedAt" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="title" attributeType="String"/>
+        <attribute name="totalWordCount" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <relationship name="chapters" optional="YES" toMany="YES" deletionRule="Cascade" ordered="YES" destinationEntity="Chapter" inverseName="book" inverseEntity="Chapter"/>
+        <relationship name="playbackState" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="PlaybackState" inverseName="book" inverseEntity="PlaybackState"/>
+    </entity>
+    <entity name="Chapter" representedClassName="Chapter" syncable="YES">
+        <attribute name="id" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="index" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="startWord" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="title" attributeType="String"/>
+        <attribute name="wordCount" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <relationship name="book" maxCount="1" deletionRule="Nullify" destinationEntity="Book" inverseName="chapters" inverseEntity="Book"/>
+        <relationship name="paragraphs" optional="YES" toMany="YES" deletionRule="Cascade" ordered="YES" destinationEntity="Paragraph" inverseName="chapter" inverseEntity="Paragraph"/>
+    </entity>
+    <entity name="Paragraph" representedClassName="Paragraph" syncable="YES">
+        <attribute name="audioStatus" attributeType="String" defaultValueString="pending"/>
+        <attribute name="id" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="index" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="startWord" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="text" attributeType="String"/>
+        <attribute name="wordCount" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <relationship name="audioSegment" optional="YES" maxCount="1" deletionRule="Cascade" destinationEntity="AudioSegment" inverseName="paragraph" inverseEntity="AudioSegment"/>
+        <relationship name="chapter" maxCount="1" deletionRule="Nullify" destinationEntity="Chapter" inverseName="paragraphs" inverseEntity="Chapter"/>
+    </entity>
+    <entity name="PlaybackState" representedClassName="PlaybackState" syncable="YES">
+        <attribute name="audioOffset" attributeType="Double" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="chapterIndex" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="paragraphIndex" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="playbackSpeed" attributeType="Float" defaultValueString="1.0" usesScalarValueType="YES"/>
+        <attribute name="updatedAt" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="voiceId" attributeType="String" defaultValueString="nova"/>
+        <attribute name="wordIndex" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
+        <relationship name="book" maxCount="1" deletionRule="Nullify" destinationEntity="Book" inverseName="playbackState" inverseEntity="Book"/>
+    </entity>
+</model>

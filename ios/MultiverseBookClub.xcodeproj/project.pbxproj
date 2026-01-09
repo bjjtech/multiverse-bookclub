@@ -1,0 +1,718 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05D218BB2166EBF806E9FC26 /* PlaybackStateEntity+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD7A7C71B193AD1BBAD5A7EF /* PlaybackStateEntity+CoreDataClass.swift */; };
+		1331E725681D7A52E9F60998 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6B747DCCCCA436CC8870527 /* AppDelegate.swift */; };
+		18E7D97D0A17F64A1FFDB3CF /* MultiverseBookClub.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 844ED9673E2B7507F661077B /* MultiverseBookClub.xcdatamodeld */; };
+		192C64D55F28F70AC433D591 /* ChapterEntity+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3259EE2ADA23E59E9E90D29 /* ChapterEntity+CoreDataProperties.swift */; };
+		1A3FAD360AA17F3943900355 /* AudioQueueManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D37C3966286701BEE989D2F8 /* AudioQueueManagerTests.swift */; };
+		1BC0469A56DC2C6759592B2C /* DemoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23281F0F749487D69AFBD376 /* DemoView.swift */; };
+		1F089F8B81E5AB70DA55D150 /* AudioCacheManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DDBFC3A2251DD2FAFBC7DF2 /* AudioCacheManagerTests.swift */; };
+		228A0ECC437771AE8E4FFDA8 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = C1A5265036CA558593177FA6 /* ZIPFoundation */; };
+		2D900F7857233A9794B5D09B /* MultiverseBookClubApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 293F62DFA037F4BD043877E6 /* MultiverseBookClubApp.swift */; };
+		2D9F396D1BEE5F711DF7F4C0 /* Cards.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5ADE51A7E07F243611912084 /* Cards.swift */; };
+		39A93EE62736A133C52BDA88 /* EPUBMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06AE08387D73591DDEFC5A19 /* EPUBMetadata.swift */; };
+		433BD5F3CF1C42910D2BB6B2 /* CoreDataStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB01FE9BA44B693AD0433821 /* CoreDataStack.swift */; };
+		5B5D60820E0F9073EF9C219E /* AudioCacheManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC305995FF9D46A5438753A2 /* AudioCacheManager.swift */; };
+		618CFC10CDAE695108B04D09 /* AudioSegmentEntity+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0520E7AAC3D6F8682957B2A2 /* AudioSegmentEntity+CoreDataClass.swift */; };
+		69983178CBCD38DE0FB6F8B4 /* ParagraphEntity+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23AC9B600B3F56EC39391ECB /* ParagraphEntity+CoreDataClass.swift */; };
+		6E7569C63EA40842AA16F7C0 /* ImportProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73013BCE16B43B0837DF6D1D /* ImportProgressView.swift */; };
+		6EB0F1CC341304A2465FBCDF /* AudioQueueManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB95AD12903DC1A31CE2E9D7 /* AudioQueueManager.swift */; };
+		74241F747AB0EEC558AA8DC3 /* EPUBParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0BC905D70465EEEB4139CE9 /* EPUBParserTests.swift */; };
+		7AF3C1353AC1E1A5A9A5DB93 /* TTSServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F21B777EDF9479AD7CEE8E65 /* TTSServiceTests.swift */; };
+		7E9F6659B25A1AAB82645524 /* AudioPlayerModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D78F0D594C9489E3018A4BB2 /* AudioPlayerModels.swift */; };
+		829EB8A271F54DA9E1F0CB92 /* KeychainManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 125CA0B9867C667219CE26F7 /* KeychainManager.swift */; };
+		8E101806128A8811FDE47D4F /* String+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A568E3770A38309633784597 /* String+Extensions.swift */; };
+		8F2A32C77FEFBB93B5AF926B /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 526CEC43AA6FF0F6D3A0EC59 /* LibraryView.swift */; };
+		9BFA2F2043EE6E20741B3CEE /* AudioSegmentEntity+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29A043BDCF8E1673FDC11DBE /* AudioSegmentEntity+CoreDataProperties.swift */; };
+		9C7EC7EDA8E2484509EBEC09 /* MultiverseBookClubTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B133510C31AE137E76646797 /* MultiverseBookClubTests.swift */; };
+		9F9B7E4771004D724CCF8BC1 /* ParagraphEntity+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 133AAC1DFDFBA7DECEBFE237 /* ParagraphEntity+CoreDataProperties.swift */; };
+		9FEA3590C2EA3B347A894FB5 /* BookEntity+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64F4B333DCEE4B1B5F7839AB /* BookEntity+CoreDataProperties.swift */; };
+		AE2393BDF67CFCAEE702AB76 /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA696D74033672DBA7D968DD /* Colors.swift */; };
+		B43F4E0BD88ADC4280AF471F /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = C321911FB36F4823604495CD /* README.md */; };
+		B9DC887CF34F0F20C6B59CC2 /* EPUBParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA548A2D6BB491352073452A /* EPUBParser.swift */; };
+		BA4CEA0A2730B15390595D48 /* Typography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 126AEB1FC7435D56627A0447 /* Typography.swift */; };
+		C1CCAE603DB5ECF69F6C5BD5 /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F33000AFD4E572B05E033787 /* PlayerView.swift */; };
+		CBE8E6AAF186B3E008FFFC4A /* EPUBImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43F0172B301ED63A3814940D /* EPUBImporter.swift */; };
+		E68653DA9D66D3F3480DD9B7 /* Book.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FE4D60DE11A7A4515079901 /* Book.swift */; };
+		E696677BFEA72B273B49E93A /* Buttons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FF44C43B03CC215724FCA0F /* Buttons.swift */; };
+		F1FCA612F81FAD54D9950760 /* BookEntity+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B140D4CB45F476A8AF138E3 /* BookEntity+CoreDataClass.swift */; };
+		F4D069C6742F209DAC20089B /* TTSModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9A7833EC14CDF67610D9296 /* TTSModels.swift */; };
+		FA34058D9671FADDA3600557 /* PlaybackStateEntity+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42EF319C97C84BC554D5A261 /* PlaybackStateEntity+CoreDataProperties.swift */; };
+		FB31A8EF8611D0BCBBE57BDA /* ProgressViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F4E5935F1CF2059634F660E /* ProgressViews.swift */; };
+		FBBF64F766F53FD9AB81078F /* XMLParsers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E7F8D0A939AEBC92F681D8A /* XMLParsers.swift */; };
+		FE1FA02B2CB66BD755F94450 /* TTSService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40214BBF024196661F10E39 /* TTSService.swift */; };
+		FEA9B402A69E89DD170E3B0B /* ChapterEntity+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73CEE7F0BF44B76F8E4DC978 /* ChapterEntity+CoreDataClass.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4D5BC75686C80A7DCC65B3D2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CC50AA90647B6F37ACCAC411 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DA4F236422B80483D18526F3;
+			remoteInfo = MultiverseBookClub;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0520E7AAC3D6F8682957B2A2 /* AudioSegmentEntity+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AudioSegmentEntity+CoreDataClass.swift"; sourceTree = "<group>"; };
+		06AE08387D73591DDEFC5A19 /* EPUBMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EPUBMetadata.swift; sourceTree = "<group>"; };
+		125CA0B9867C667219CE26F7 /* KeychainManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainManager.swift; sourceTree = "<group>"; };
+		126AEB1FC7435D56627A0447 /* Typography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Typography.swift; sourceTree = "<group>"; };
+		133AAC1DFDFBA7DECEBFE237 /* ParagraphEntity+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ParagraphEntity+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		23281F0F749487D69AFBD376 /* DemoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoView.swift; sourceTree = "<group>"; };
+		23AC9B600B3F56EC39391ECB /* ParagraphEntity+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ParagraphEntity+CoreDataClass.swift"; sourceTree = "<group>"; };
+		293F62DFA037F4BD043877E6 /* MultiverseBookClubApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultiverseBookClubApp.swift; sourceTree = "<group>"; };
+		29A043BDCF8E1673FDC11DBE /* AudioSegmentEntity+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AudioSegmentEntity+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		2B140D4CB45F476A8AF138E3 /* BookEntity+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BookEntity+CoreDataClass.swift"; sourceTree = "<group>"; };
+		3F4E5935F1CF2059634F660E /* ProgressViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressViews.swift; sourceTree = "<group>"; };
+		42EF319C97C84BC554D5A261 /* PlaybackStateEntity+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlaybackStateEntity+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		43F0172B301ED63A3814940D /* EPUBImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EPUBImporter.swift; sourceTree = "<group>"; };
+		4FE4D60DE11A7A4515079901 /* Book.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Book.swift; sourceTree = "<group>"; };
+		526CEC43AA6FF0F6D3A0EC59 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		5ADE51A7E07F243611912084 /* Cards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cards.swift; sourceTree = "<group>"; };
+		64F4B333DCEE4B1B5F7839AB /* BookEntity+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BookEntity+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		6E7F8D0A939AEBC92F681D8A /* XMLParsers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XMLParsers.swift; sourceTree = "<group>"; };
+		6FF44C43B03CC215724FCA0F /* Buttons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Buttons.swift; sourceTree = "<group>"; };
+		73013BCE16B43B0837DF6D1D /* ImportProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportProgressView.swift; sourceTree = "<group>"; };
+		73CEE7F0BF44B76F8E4DC978 /* ChapterEntity+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ChapterEntity+CoreDataClass.swift"; sourceTree = "<group>"; };
+		7DDBFC3A2251DD2FAFBC7DF2 /* AudioCacheManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioCacheManagerTests.swift; sourceTree = "<group>"; };
+		8C13F70B6667BF1B8FD10914 /* MultiverseBookClubTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MultiverseBookClubTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A568E3770A38309633784597 /* String+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+Extensions.swift"; sourceTree = "<group>"; };
+		AA696D74033672DBA7D968DD /* Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Colors.swift; sourceTree = "<group>"; };
+		AB95AD12903DC1A31CE2E9D7 /* AudioQueueManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioQueueManager.swift; sourceTree = "<group>"; };
+		AC305995FF9D46A5438753A2 /* AudioCacheManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioCacheManager.swift; sourceTree = "<group>"; };
+		AD7A7C71B193AD1BBAD5A7EF /* PlaybackStateEntity+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlaybackStateEntity+CoreDataClass.swift"; sourceTree = "<group>"; };
+		B133510C31AE137E76646797 /* MultiverseBookClubTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultiverseBookClubTests.swift; sourceTree = "<group>"; };
+		B3259EE2ADA23E59E9E90D29 /* ChapterEntity+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ChapterEntity+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		C321911FB36F4823604495CD /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		CA548A2D6BB491352073452A /* EPUBParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EPUBParser.swift; sourceTree = "<group>"; };
+		CB01FE9BA44B693AD0433821 /* CoreDataStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataStack.swift; sourceTree = "<group>"; };
+		D37C3966286701BEE989D2F8 /* AudioQueueManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioQueueManagerTests.swift; sourceTree = "<group>"; };
+		D40214BBF024196661F10E39 /* TTSService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TTSService.swift; sourceTree = "<group>"; };
+		D6B747DCCCCA436CC8870527 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		D78F0D594C9489E3018A4BB2 /* AudioPlayerModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayerModels.swift; sourceTree = "<group>"; };
+		DFDFE4295E548860C178B129 /* MultiverseBookClub.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MultiverseBookClub.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E0BC905D70465EEEB4139CE9 /* EPUBParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EPUBParserTests.swift; sourceTree = "<group>"; };
+		F21B777EDF9479AD7CEE8E65 /* TTSServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TTSServiceTests.swift; sourceTree = "<group>"; };
+		F33000AFD4E572B05E033787 /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerView.swift; sourceTree = "<group>"; };
+		F9A7833EC14CDF67610D9296 /* TTSModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TTSModels.swift; sourceTree = "<group>"; };
+		FB9E351FF15FAAC65BC2AAAE /* MultiverseBookClub.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = MultiverseBookClub.xcdatamodel; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2D7C4C766AC5EFCF0A1E073E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				228A0ECC437771AE8E4FFDA8 /* ZIPFoundation in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00B3D8573869923243D12A84 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				A568E3770A38309633784597 /* String+Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		07C66BDF8EAE0A58FB4DE3CA /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AC305995FF9D46A5438753A2 /* AudioCacheManager.swift */,
+				AB95AD12903DC1A31CE2E9D7 /* AudioQueueManager.swift */,
+				D40214BBF024196661F10E39 /* TTSService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		086DC9E6BFC3B21E120F56FC /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				309207932B07AD7594E91E3B /* EPUBKit */,
+				00B3D8573869923243D12A84 /* Extensions */,
+				125CA0B9867C667219CE26F7 /* KeychainManager.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		219C0E66F15CCB374658D6BB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D6B747DCCCCA436CC8870527 /* AppDelegate.swift */,
+				23281F0F749487D69AFBD376 /* DemoView.swift */,
+				293F62DFA037F4BD043877E6 /* MultiverseBookClubApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		22306B0C4D1C2463D06BFA4A /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				CB01FE9BA44B693AD0433821 /* CoreDataStack.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		2ADE78A6A6F0B56683903B5C /* Import */ = {
+			isa = PBXGroup;
+			children = (
+				43F0172B301ED63A3814940D /* EPUBImporter.swift */,
+				73013BCE16B43B0837DF6D1D /* ImportProgressView.swift */,
+			);
+			path = Import;
+			sourceTree = "<group>";
+		};
+		309207932B07AD7594E91E3B /* EPUBKit */ = {
+			isa = PBXGroup;
+			children = (
+				CA548A2D6BB491352073452A /* EPUBParser.swift */,
+				6E7F8D0A939AEBC92F681D8A /* XMLParsers.swift */,
+			);
+			path = EPUBKit;
+			sourceTree = "<group>";
+		};
+		40C3484743C5EA7D12C5579E /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				2ADE78A6A6F0B56683903B5C /* Import */,
+				A9D2F149F96C19138FE5F480 /* Library */,
+				C2F3336F2B299800E6B978B5 /* Player */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		677F22C69FA38FAD77DCE9EB /* MultiverseBookClub */ = {
+			isa = PBXGroup;
+			children = (
+				219C0E66F15CCB374658D6BB /* App */,
+				6D48FE67720B1E2A48218EAF /* DesignSystem */,
+				40C3484743C5EA7D12C5579E /* Features */,
+				6EFF4ADCDCFB11104575A683 /* Models */,
+				22306B0C4D1C2463D06BFA4A /* Persistence */,
+				07C66BDF8EAE0A58FB4DE3CA /* Services */,
+				086DC9E6BFC3B21E120F56FC /* Utilities */,
+				844ED9673E2B7507F661077B /* MultiverseBookClub.xcdatamodeld */,
+			);
+			path = MultiverseBookClub;
+			sourceTree = "<group>";
+		};
+		6D48FE67720B1E2A48218EAF /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				6FF44C43B03CC215724FCA0F /* Buttons.swift */,
+				5ADE51A7E07F243611912084 /* Cards.swift */,
+				AA696D74033672DBA7D968DD /* Colors.swift */,
+				3F4E5935F1CF2059634F660E /* ProgressViews.swift */,
+				C321911FB36F4823604495CD /* README.md */,
+				126AEB1FC7435D56627A0447 /* Typography.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		6EFF4ADCDCFB11104575A683 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D78F0D594C9489E3018A4BB2 /* AudioPlayerModels.swift */,
+				0520E7AAC3D6F8682957B2A2 /* AudioSegmentEntity+CoreDataClass.swift */,
+				29A043BDCF8E1673FDC11DBE /* AudioSegmentEntity+CoreDataProperties.swift */,
+				4FE4D60DE11A7A4515079901 /* Book.swift */,
+				2B140D4CB45F476A8AF138E3 /* BookEntity+CoreDataClass.swift */,
+				64F4B333DCEE4B1B5F7839AB /* BookEntity+CoreDataProperties.swift */,
+				73CEE7F0BF44B76F8E4DC978 /* ChapterEntity+CoreDataClass.swift */,
+				B3259EE2ADA23E59E9E90D29 /* ChapterEntity+CoreDataProperties.swift */,
+				06AE08387D73591DDEFC5A19 /* EPUBMetadata.swift */,
+				23AC9B600B3F56EC39391ECB /* ParagraphEntity+CoreDataClass.swift */,
+				133AAC1DFDFBA7DECEBFE237 /* ParagraphEntity+CoreDataProperties.swift */,
+				AD7A7C71B193AD1BBAD5A7EF /* PlaybackStateEntity+CoreDataClass.swift */,
+				42EF319C97C84BC554D5A261 /* PlaybackStateEntity+CoreDataProperties.swift */,
+				F9A7833EC14CDF67610D9296 /* TTSModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		73340CF44A010920E701CF19 /* MultiverseBookClubTests */ = {
+			isa = PBXGroup;
+			children = (
+				7DDBFC3A2251DD2FAFBC7DF2 /* AudioCacheManagerTests.swift */,
+				D37C3966286701BEE989D2F8 /* AudioQueueManagerTests.swift */,
+				E0BC905D70465EEEB4139CE9 /* EPUBParserTests.swift */,
+				B133510C31AE137E76646797 /* MultiverseBookClubTests.swift */,
+				F21B777EDF9479AD7CEE8E65 /* TTSServiceTests.swift */,
+			);
+			path = MultiverseBookClubTests;
+			sourceTree = "<group>";
+		};
+		A9D2F149F96C19138FE5F480 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				526CEC43AA6FF0F6D3A0EC59 /* LibraryView.swift */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		A9DCA1CDF3BB87CD3161EEDD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DFDFE4295E548860C178B129 /* MultiverseBookClub.app */,
+				8C13F70B6667BF1B8FD10914 /* MultiverseBookClubTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ACC6C908140F30533C4D1C7A = {
+			isa = PBXGroup;
+			children = (
+				677F22C69FA38FAD77DCE9EB /* MultiverseBookClub */,
+				73340CF44A010920E701CF19 /* MultiverseBookClubTests */,
+				A9DCA1CDF3BB87CD3161EEDD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C2F3336F2B299800E6B978B5 /* Player */ = {
+			isa = PBXGroup;
+			children = (
+				F33000AFD4E572B05E033787 /* PlayerView.swift */,
+			);
+			path = Player;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		40FED1E833A322B96E8B3BAD /* MultiverseBookClubTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9BFE9D890A35757EC1C3F09D /* Build configuration list for PBXNativeTarget "MultiverseBookClubTests" */;
+			buildPhases = (
+				BD6155EE5EA13776B628D663 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5A62FC1B49C32CAA8A4EC4B9 /* PBXTargetDependency */,
+			);
+			name = MultiverseBookClubTests;
+			packageProductDependencies = (
+			);
+			productName = MultiverseBookClubTests;
+			productReference = 8C13F70B6667BF1B8FD10914 /* MultiverseBookClubTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DA4F236422B80483D18526F3 /* MultiverseBookClub */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 25F7A147D75F2A675B80B262 /* Build configuration list for PBXNativeTarget "MultiverseBookClub" */;
+			buildPhases = (
+				C66A6A379B4719E5EF896046 /* Sources */,
+				8F245292B3C21AEA1278C79D /* Resources */,
+				2D7C4C766AC5EFCF0A1E073E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MultiverseBookClub;
+			packageProductDependencies = (
+				C1A5265036CA558593177FA6 /* ZIPFoundation */,
+			);
+			productName = MultiverseBookClub;
+			productReference = DFDFE4295E548860C178B129 /* MultiverseBookClub.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CC50AA90647B6F37ACCAC411 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					DA4F236422B80483D18526F3 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 0C017F5B50A005E377BD0E53 /* Build configuration list for PBXProject "MultiverseBookClub" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = ACC6C908140F30533C4D1C7A;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				78398C026391926319FD33A7 /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DA4F236422B80483D18526F3 /* MultiverseBookClub */,
+				40FED1E833A322B96E8B3BAD /* MultiverseBookClubTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8F245292B3C21AEA1278C79D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B43F4E0BD88ADC4280AF471F /* README.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BD6155EE5EA13776B628D663 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1F089F8B81E5AB70DA55D150 /* AudioCacheManagerTests.swift in Sources */,
+				1A3FAD360AA17F3943900355 /* AudioQueueManagerTests.swift in Sources */,
+				74241F747AB0EEC558AA8DC3 /* EPUBParserTests.swift in Sources */,
+				9C7EC7EDA8E2484509EBEC09 /* MultiverseBookClubTests.swift in Sources */,
+				7AF3C1353AC1E1A5A9A5DB93 /* TTSServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C66A6A379B4719E5EF896046 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1331E725681D7A52E9F60998 /* AppDelegate.swift in Sources */,
+				5B5D60820E0F9073EF9C219E /* AudioCacheManager.swift in Sources */,
+				7E9F6659B25A1AAB82645524 /* AudioPlayerModels.swift in Sources */,
+				6EB0F1CC341304A2465FBCDF /* AudioQueueManager.swift in Sources */,
+				618CFC10CDAE695108B04D09 /* AudioSegmentEntity+CoreDataClass.swift in Sources */,
+				9BFA2F2043EE6E20741B3CEE /* AudioSegmentEntity+CoreDataProperties.swift in Sources */,
+				E68653DA9D66D3F3480DD9B7 /* Book.swift in Sources */,
+				F1FCA612F81FAD54D9950760 /* BookEntity+CoreDataClass.swift in Sources */,
+				9FEA3590C2EA3B347A894FB5 /* BookEntity+CoreDataProperties.swift in Sources */,
+				E696677BFEA72B273B49E93A /* Buttons.swift in Sources */,
+				2D9F396D1BEE5F711DF7F4C0 /* Cards.swift in Sources */,
+				FEA9B402A69E89DD170E3B0B /* ChapterEntity+CoreDataClass.swift in Sources */,
+				192C64D55F28F70AC433D591 /* ChapterEntity+CoreDataProperties.swift in Sources */,
+				AE2393BDF67CFCAEE702AB76 /* Colors.swift in Sources */,
+				433BD5F3CF1C42910D2BB6B2 /* CoreDataStack.swift in Sources */,
+				1BC0469A56DC2C6759592B2C /* DemoView.swift in Sources */,
+				CBE8E6AAF186B3E008FFFC4A /* EPUBImporter.swift in Sources */,
+				39A93EE62736A133C52BDA88 /* EPUBMetadata.swift in Sources */,
+				B9DC887CF34F0F20C6B59CC2 /* EPUBParser.swift in Sources */,
+				6E7569C63EA40842AA16F7C0 /* ImportProgressView.swift in Sources */,
+				829EB8A271F54DA9E1F0CB92 /* KeychainManager.swift in Sources */,
+				8F2A32C77FEFBB93B5AF926B /* LibraryView.swift in Sources */,
+				18E7D97D0A17F64A1FFDB3CF /* MultiverseBookClub.xcdatamodeld in Sources */,
+				2D900F7857233A9794B5D09B /* MultiverseBookClubApp.swift in Sources */,
+				69983178CBCD38DE0FB6F8B4 /* ParagraphEntity+CoreDataClass.swift in Sources */,
+				9F9B7E4771004D724CCF8BC1 /* ParagraphEntity+CoreDataProperties.swift in Sources */,
+				05D218BB2166EBF806E9FC26 /* PlaybackStateEntity+CoreDataClass.swift in Sources */,
+				FA34058D9671FADDA3600557 /* PlaybackStateEntity+CoreDataProperties.swift in Sources */,
+				C1CCAE603DB5ECF69F6C5BD5 /* PlayerView.swift in Sources */,
+				FB31A8EF8611D0BCBBE57BDA /* ProgressViews.swift in Sources */,
+				8E101806128A8811FDE47D4F /* String+Extensions.swift in Sources */,
+				F4D069C6742F209DAC20089B /* TTSModels.swift in Sources */,
+				FE1FA02B2CB66BD755F94450 /* TTSService.swift in Sources */,
+				BA4CEA0A2730B15390595D48 /* Typography.swift in Sources */,
+				FBBF64F766F53FD9AB81078F /* XMLParsers.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5A62FC1B49C32CAA8A4EC4B9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DA4F236422B80483D18526F3 /* MultiverseBookClub */;
+			targetProxy = 4D5BC75686C80A7DCC65B3D2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		38F8FBE50BE5AC677BFA78DD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		7464FD5149E2AFC2A3B9A6AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = audio;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.multiverse.bookclub;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BB889448D34BF6F01B36EA08 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		D9FD8F0B9098EDFD0B9F165B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.multiverse.bookclub.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MultiverseBookClub.app/MultiverseBookClub";
+			};
+			name = Release;
+		};
+		E02FE75772CA321B74F9EF97 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = audio;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.multiverse.bookclub;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E1EF451122BB1CE1D53F3A63 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.multiverse.bookclub.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MultiverseBookClub.app/MultiverseBookClub";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0C017F5B50A005E377BD0E53 /* Build configuration list for PBXProject "MultiverseBookClub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB889448D34BF6F01B36EA08 /* Debug */,
+				38F8FBE50BE5AC677BFA78DD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		25F7A147D75F2A675B80B262 /* Build configuration list for PBXNativeTarget "MultiverseBookClub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E02FE75772CA321B74F9EF97 /* Debug */,
+				7464FD5149E2AFC2A3B9A6AC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9BFE9D890A35757EC1C3F09D /* Build configuration list for PBXNativeTarget "MultiverseBookClubTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E1EF451122BB1CE1D53F3A63 /* Debug */,
+				D9FD8F0B9098EDFD0B9F165B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		78398C026391926319FD33A7 /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/weichsel/ZIPFoundation";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.9.19;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C1A5265036CA558593177FA6 /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 78398C026391926319FD33A7 /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			productName = ZIPFoundation;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		844ED9673E2B7507F661077B /* MultiverseBookClub.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				FB9E351FF15FAAC65BC2AAAE /* MultiverseBookClub.xcdatamodel */,
+			);
+			currentVersion = FB9E351FF15FAAC65BC2AAAE /* MultiverseBookClub.xcdatamodel */;
+			path = MultiverseBookClub.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = CC50AA90647B6F37ACCAC411 /* Project object */;
+}

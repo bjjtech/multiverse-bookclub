@@ -1,0 +1,8 @@
+# Backend Services
+
+This directory will contain:
+- Supabase functions and schema (GROUP F)
+- Shared audio cache service (GROUP S)
+- API gateway and utilities
+
+Coming in V1.0+

@@ -1,0 +1,77 @@
+name: MultiverseBookClub
+options:
+  bundleIdPrefix: com.multiverse
+  deploymentTarget:
+    iOS: "17.0"
+  developmentLanguage: en
+  groupSortPosition: top
+
+packages:
+  ZIPFoundation:
+    url: https://github.com/weichsel/ZIPFoundation
+    from: 0.9.19
+
+settings:
+  SWIFT_VERSION: "5.9"
+  IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+
+targets:
+  MultiverseBookClub:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - MultiverseBookClub
+    dependencies:
+      - package: ZIPFoundation
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.multiverse.bookclub
+      GENERATE_INFOPLIST_FILE: YES
+      INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+      INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+      INFOPLIST_KEY_UILaunchScreen_Generation: YES
+      INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+      INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown"
+      ENABLE_PREVIEWS: YES
+      SWIFT_EMIT_LOC_STRINGS: YES
+      SWIFT_VERSION: "5.9"
+      TARGETED_DEVICE_FAMILY: "1,2"
+      # Background audio capability
+      INFOPLIST_KEY_UIBackgroundModes: audio
+      # Code signing for development
+      CODE_SIGN_STYLE: Automatic
+      CODE_SIGN_IDENTITY: "Apple Development"
+    scheme:
+      testTargets:
+        - MultiverseBookClubTests
+      gatherCoverageData: true
+
+  MultiverseBookClubTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - MultiverseBookClubTests
+    dependencies:
+      - target: MultiverseBookClub
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.multiverse.bookclub.tests
+      GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  MultiverseBookClub:
+    build:
+      targets:
+        MultiverseBookClub: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      gatherCoverageData: true
+      targets:
+        - MultiverseBookClubTests
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release
